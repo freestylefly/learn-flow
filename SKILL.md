@@ -1,5 +1,5 @@
 ---
-name: learn-flow
+name: learn-flow-skill
 description: >
   高效学习智能助手。基于费曼学习法、间隔重复、刻意练习等科学学习理论，
   帮用户把"我想学XX"变成一份可执行的学习计划，并在学习过程中持续检验
@@ -7,7 +7,7 @@ description: >
   当用户提到"学习计划""怎么学""费曼学习法""知识点拆解""学习复盘"时触发。
 ---
 
-# Learn Flow —— 高效学习智能助手
+# Learn Flow Skill —— 高效学习智能助手
 
 ## 概述
 
